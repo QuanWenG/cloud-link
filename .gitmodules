@@ -1,0 +1,6 @@
+[submodule "front/clound-link"]
+	path = front/clound-link
+	url = https://github.com/QuanWenG/cloud-link-front.git
+[submodule "backend/cloud-link"]
+	path = backend/cloud-link
+	url = https://github.com/QuanWenG/cloud-link-backend.git
